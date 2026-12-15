@@ -1,27 +1,24 @@
 ## 👋 Hi there, I'm Muhammad Rayasat!
 
-A passionate **Agentic AI Developer** and aspiring full-stack innovator, I specialize in building autonomous AI systems that can think, act, and automate real-world business operations. With hands-on experience in Python, C, C++, and modern AI agent frameworks, I love turning complex problems into intelligent, human-in-the-loop solutions.
+**Agentic AI Developer** from Lahore, Pakistan — BSCS student at **NUML Lahore**. I build autonomous AI systems and business automation with human-in-the-loop approval: agents that handle real work, but never act without a human yes where it matters.
 
-### What Sets Me Apart:
+### 🚀 Featured projects
 
-🚀 **Agentic AI Pioneer**: Built **AI\_Employee** — an autonomous AI system that handles Gmail automation, WhatsApp replies, social media posting, and Odoo accounting with full human approval workflows.
+- 🤖 **[AI Employee](https://github.com/MuhammadRayasat/AI_Employee)** — autonomous AI business system for Gmail, WhatsApp and social media with human approval workflows (Python, Node.js, Claude AI, MCP)
+- 💬 **[AI Customer Support Resolution Agent](https://github.com/MuhammadRayasat/Ai-Support-Agent)** — FastAPI + Gemini + ChromaDB RAG support agent with React frontend, JWT auth, allowlisted tools and human escalation
+- 📱 **[WhatsApp FTE](https://github.com/MuhammadRayasat/Whatsapp_FTE)** — WhatsApp AI chatbot for company employees (TypeScript, OpenClaw, Gemini, role-based access)
+- 🎯 **[Job Apply Agent](https://github.com/MuhammadRayasat/Job_Apply_Agent)** — scrapes job listings, matches them to a CV with Gemini, drafts tailored cover letters
+- ⚡ **[FastByRayasat](https://github.com/MuhammadRayasat/fast-by-rayasat)** — fast, minimal internet speed test, live on Vercel
+- 📈 **[Trading Journal](https://github.com/MuhammadRayasat/trading-journal)** — Next.js trading journal to log trades and review performance
 
-💡 **Multi-Language Programmer**: Proficient in **Python, C, and C++** for building powerful backends and AI logic, combined with clean front-end development using HTML, CSS & JavaScript.
+### 🛠️ Stack
 
-🎯 **Creative Technologist**: Designed modern interactive websites like **Eid-Mubarak** (fully responsive with animations, confetti, and background music) and maintain a collection of personal projects showcasing responsive UI/UX.
+Python · FastAPI · Gemini & other LLMs · RAG / ChromaDB · MCP · React / Next.js · TypeScript · C++ · Java
 
-💡 **Prompt Engineer & Video Creator**: Skilled in prompt engineering for AI agents, plus professional video editing with CapCut and Adobe Premiere Pro. MS Office Specialist with strong command on documentation and presentations.
+### 📫 Connect
 
-I am currently pursuing **BSCS** from **NUML University** and have ongoing AI & Computing courses under **PIAIC**. I am always exploring new ways to integrate AI into practical applications and continuously learning to stay ahead in the fast-evolving tech world.
-
-Apart from coding, I enjoy creating content, video editing, and solving real problems through automation. I believe in building tech that is not only powerful but also user-friendly and reliable.
+- 🌐 Portfolio → [rayasat.vercel.app](https://rayasat.vercel.app)
+- 💼 LinkedIn → [Muhammad Rayasat](https://www.linkedin.com/in/MuhammadRayasat)
+- ✉️ Email → [onlinee723@gmail.com](mailto:onlinee723@gmail.com)
 
 Open to collaborations, freelance AI automation projects, and learning opportunities!
-
----
-
-**Connect with me:**
-
-* LinkedIn → [Muhammad Rayasat](https://pk.linkedin.com/in/m-rayasat)
-* GitHub Projects → [AI\_Employee](https://github.com/M-Rayasat/AI_Employee) | [Eid-Mubarak](https://github.com/M-Rayasat/Eid-Mubarak) | [WhatsApp FTE](https://github.com/M-Rayasat/Whatsapp_FTE)
-* Email → [onlinee723@gmail.com](mailto:onlinee723@gmail.com)
