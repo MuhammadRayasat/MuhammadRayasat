@@ -1,5 +1,12 @@
 ## 👋 Hi there, I'm Muhammad Rayasat!
+###
 
+<p>
+  <img src="https://komarev.com/ghpvc/?username=muhammadrayasat&label=Profile%20views&color=0e75b6&style=flat" alt="MuhammadRayasat" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=maurodesouza.maurodesouza&" />
+</p>
+
+###
 **Agentic AI Developer** from Lahore, Pakistan — BSCS student at **NUML Lahore**. I build autonomous AI systems and business automation with human-in-the-loop approval: agents that handle real work, but never act without a human yes where it matters.
 
 ### 🚀 Featured projects
