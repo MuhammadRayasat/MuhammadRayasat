@@ -2,9 +2,10 @@
 ###
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=muhammadrayasat&label=Profile%20views&color=0e75b6&style=flat" alt="MuhammadRayasat" />
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=maurodesouza.maurodesouza&" />
+  <img src="https://komarev.com/ghpvc/?username=muhammadrayasat&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=muhammadrayasat.muhammadrayasat" alt="Visitors" />
 </p>
+
 
 ###
 **Agentic AI Developer** from Lahore, Pakistan — BSCS student at **NUML Lahore**. I build autonomous AI systems and business automation with human-in-the-loop approval: agents that handle real work, but never act without a human yes where it matters.
@@ -29,3 +30,4 @@ Python · FastAPI · Gemini & other LLMs · RAG / ChromaDB · MCP · React / Nex
 - ✉️ Email → [onlinee723@gmail.com](mailto:onlinee723@gmail.com)
 
 Open to collaborations, freelance AI automation projects, and learning opportunities!
+
