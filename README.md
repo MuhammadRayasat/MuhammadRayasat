@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,100:FF8C42&height=220&section=header&text=Muhammad%20Rayasat&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=I%20BUILD%20AI%20AGENTS%20%26%20AUTOMATION%20WORKFLOWS&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FF8C42&height=220&section=header&text=Muhammad%20Rayasat&fontSize=48&fontColor=FFFFFF" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=FF8C42&center=true&vCenter=true&width=640&lines=AI+Agents+%7C+RAG+%7C+FastAPI+%7C+Gemini;BSCS+%40+NUML+Lahore;Building+systems+that+resolve%2C+not+just+chat" alt="Typing SVG"/>
 
@@ -80,8 +80,8 @@ Fast.com-style speed test — download → upload → ping/jitter, live on Verce
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MuhammadRayasat&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A0A0A&title_color=FF8C42&icon_color=FF8C42&text_color=E5E7EB"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadRayasat&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A0A0A&title_color=FF8C42&text_color=E5E7EB"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MuhammadRayasat&theme=tokyonight"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MuhammadRayasat&theme=tokyonight"/>
 
 <img src="https://streak-stats.demolab.com/?user=MuhammadRayasat&theme=tokyonight&hide_border=true&background=0A0A0A&ring=FF8C42&fire=FF8C42&currStreakLabel=FF8C42" alt="GitHub streak"/>
 
