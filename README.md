@@ -66,7 +66,7 @@
 <div align="center">
 
 <img height="180" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MuhammadRayasat&theme=tokyonight"/>
-<img height="180" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MuhammadRayasat&theme=tokyonight"/>
+<img height="180" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MuhammadRayasat&theme=tokyonight"/>
 
 <img width="49%" src="https://streak-stats.demolab.com/?user=MuhammadRayasat&theme=tokyonight&hide_border=true&background=0A0A0A&ring=EA580C&fire=EA580C&currStreakLabel=EA580C" alt="GitHub streak"/>
 
