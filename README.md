@@ -34,28 +34,12 @@
 
 ## 🚀 Featured Work
 
-<table>
-<tr>
-<td width="50%">
-
-### 🤖 AI Customer Support Resolution Agent
-FastAPI + Gemini + ChromaDB RAG + React. Tool-using agent with JWT auth, allowlisted tools and human escalation for refunds.
-
-`FastAPI` `Gemini` `ChromaDB` `React`
-
-</td>
-<td width="50%">
-
-### ⚡ FastByRayasat
-Fast.com-style speed test — download → upload → ping/jitter, live on Vercel.
-
-`Next.js` `Vercel` `Web APIs`
-
-**Live:** fastbyrayasat.vercel.app
-
-</td>
-</tr>
-</table>
+- 🤖 **[AI Employee](https://github.com/MuhammadRayasat/AI_Employee)** — autonomous AI business system for Gmail, WhatsApp and social media with human approval workflows (Python, Node.js, Claude AI, MCP)
+- 💬 **[AI Customer Support Resolution Agent](https://github.com/MuhammadRayasat/Ai-Support-Agent)** — FastAPI + Gemini + ChromaDB RAG, React frontend, JWT auth, allowlisted tools, human escalation
+- 📱 **[WhatsApp FTE](https://github.com/MuhammadRayasat/Whatsapp_FTE)** — WhatsApp AI chatbot for company employees (TypeScript, OpenClaw, Gemini, role-based access)
+- 🎯 **[Job Apply Agent](https://github.com/MuhammadRayasat/Job_Apply_Agent)** — scrapes job listings, matches CV with Gemini, drafts tailored cover letters
+- ⚡ **[FastByRayasat](https://github.com/MuhammadRayasat/fast-by-rayasat)** — minimal internet speed test, live at fastbyrayasat.vercel.app
+- 📈 **[Trading Journal](https://github.com/MuhammadRayasat/trading-journal)** — Next.js trading journal to log trades and review performance
 
 ---
 
