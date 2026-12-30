@@ -1,13 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FF8C42&height=220&section=header&text=Muhammad%20Rayasat&fontSize=48&fontColor=FFFFFF" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,100:B45309&height=220&section=header&text=Muhammad%20Rayasat&fontSize=48&fontColor=FFFFFF" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=FF8C42&center=true&vCenter=true&width=640&lines=AI+Agents+%7C+RAG+%7C+FastAPI+%7C+Gemini;BSCS+%40+NUML+Lahore;Building+systems+that+resolve%2C+not+just+chat" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=EA580C&center=true&vCenter=true&width=640&lines=AI+Agents+%7C+RAG+%7C+FastAPI+%7C+Gemini;BSCS+%40+NUML+Lahore;Building+systems+that+resolve%2C+not+just+chat" alt="Typing SVG"/>
 
 <p>
-<img src="https://img.shields.io/badge/Lahore-Pakistan-FF8C42?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/Lahore-Pakistan-EA580C?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Freelance-0A0A0A?style=for-the-badge"/>
-<img src="https://komarev.com/ghpvc/?username=MuhammadRayasat&color=FF8C42&style=for-the-badge&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=MuhammadRayasat&color=B45309&style=for-the-badge&label=PROFILE+VIEWS"/>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=MuhammadRayasat.MuhammadRayasat&left_color=0A0A0A&right_color=B45309&left_text=Visitors"/>
 </p>
 
 <p>
@@ -83,9 +84,9 @@ Fast.com-style speed test — download → upload → ping/jitter, live on Verce
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MuhammadRayasat&theme=tokyonight"/>
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MuhammadRayasat&theme=tokyonight"/>
 
-<img src="https://streak-stats.demolab.com/?user=MuhammadRayasat&theme=tokyonight&hide_border=true&background=0A0A0A&ring=FF8C42&fire=FF8C42&currStreakLabel=FF8C42" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com/?user=MuhammadRayasat&theme=tokyonight&hide_border=true&background=0A0A0A&ring=EA580C&fire=EA580C&currStreakLabel=EA580C" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadRayasat&bg_color=0A0A0A&color=E5E7EB&line=FF8C42&point=FF8C42&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadRayasat&bg_color=0A0A0A&color=E5E7EB&line=EA580C&point=EA580C&area=true&hide_border=true" width="100%"/>
 
 </div>
 
@@ -95,6 +96,6 @@ Fast.com-style speed test — download → upload → ping/jitter, live on Verce
 
 ### *"Building intelligent systems, one agent at a time."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8C42,100:0A0A0A&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EA580C,100:0A0A0A&height=120&section=footer" width="100%"/>
 
 </div>
