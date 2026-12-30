@@ -65,10 +65,10 @@
 
 <div align="center">
 
-<img height="180" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MuhammadRayasat&theme=tokyonight"/>
-<img height="180" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MuhammadRayasat&theme=tokyonight"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MuhammadRayasat&theme=tokyonight"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MuhammadRayasat&theme=tokyonight"/>
 
-<img width="49%" src="https://streak-stats.demolab.com/?user=MuhammadRayasat&theme=tokyonight&hide_border=true&background=0A0A0A&ring=EA580C&fire=EA580C&currStreakLabel=EA580C" alt="GitHub streak"/>
+<img width="100%" src="https://streak-stats.demolab.com/?user=MuhammadRayasat&theme=tokyonight&hide_border=true&background=0A0A0A&ring=EA580C&fire=EA580C&currStreakLabel=EA580C" alt="GitHub streak"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadRayasat&bg_color=0A0A0A&color=E5E7EB&line=EA580C&point=EA580C&area=true&hide_border=true" width="100%"/>
 
