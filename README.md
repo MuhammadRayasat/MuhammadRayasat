@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,100:B45309&height=220&section=header&text=Muhammad%20Rayasat&fontSize=48&fontColor=FFFFFF" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:7C3AED,100:06B6D4&height=220&section=header&text=Muhammad%20Rayasat&fontSize=48&fontColor=FFFFFF&desc=I%20BUILD%20AI%20AGENTS&descAlignY=62" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=EA580C&center=true&vCenter=true&width=640&lines=AI+Agents+%7C+RAG+%7C+FastAPI+%7C+Gemini;BSCS+%40+NUML+Lahore;Building+systems+that+resolve%2C+not+just+chat" alt="Typing SVG"/>
 
