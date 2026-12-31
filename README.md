@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:9A3412,100:EA580C&height=220&section=header&text=Muhammad%20Rayasat&fontSize=48&fontColor=FFFFFF&desc=I%20BUILD%20AI%20AGENTS&descAlignY=62" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:8A6D1F,100:D4AF37&height=220&section=header&text=Muhammad%20Rayasat&fontSize=48&fontColor=FFFFFF&desc=I%20BUILD%20AI%20AGENTS&descAlignY=62" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=EA580C&center=true&vCenter=true&width=640&lines=AI+Agents+%7C+RAG+%7C+FastAPI+%7C+Gemini;BSCS+%40+NUML+Lahore;Building+systems+that+resolve%2C+not+just+chat" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=D4AF37&center=true&vCenter=true&width=640&lines=AI+Agents+%7C+RAG+%7C+FastAPI+%7C+Gemini;BSCS+%40+NUML+Lahore;Building+systems+that+resolve%2C+not+just+chat" alt="Typing SVG"/>
 
 <p>
-<img src="https://img.shields.io/badge/Lahore-Pakistan-EA580C?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/Lahore-Pakistan-D4AF37?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Freelance-0A0A0A?style=for-the-badge"/>
-<img src="https://komarev.com/ghpvc/?username=MuhammadRayasat&color=B45309&style=for-the-badge&label=PROFILE+VIEWS"/>
-<img src="https://visitor-badge.laobi.icu/badge?page_id=MuhammadRayasat.MuhammadRayasat&left_color=0A0A0A&right_color=B45309&left_text=Visitors"/>
+<img src="https://komarev.com/ghpvc/?username=MuhammadRayasat&color=B8860B&style=for-the-badge&label=PROFILE+VIEWS"/>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=MuhammadRayasat.MuhammadRayasat&left_color=0A0A0A&right_color=B8860B&left_text=Visitors"/>
 </p>
 
 <p>
@@ -70,9 +70,9 @@
 <td width="50%"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MuhammadRayasat&theme=tokyonight"/></td>
 </tr></table>
 
-<img width="100%" src="https://streak-stats.demolab.com/?user=MuhammadRayasat&theme=tokyonight&hide_border=true&background=0A0A0A&ring=EA580C&fire=EA580C&currStreakLabel=EA580C" alt="GitHub streak"/>
+<img width="100%" src="https://streak-stats.demolab.com/?user=MuhammadRayasat&theme=tokyonight&hide_border=true&background=0A0A0A&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadRayasat&bg_color=0A0A0A&color=E5E7EB&line=EA580C&point=EA580C&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadRayasat&bg_color=0A0A0A&color=E5E7EB&line=D4AF37&point=D4AF37&area=true&hide_border=true" width="100%"/>
 
 </div>
 
@@ -82,6 +82,6 @@
 
 ### *"Building intelligent systems, one agent at a time."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EA580C,100:0A0A0A&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,100:0A0A0A&height=120&section=footer" width="100%"/>
 
 </div>
